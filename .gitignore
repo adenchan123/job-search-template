@@ -1,0 +1,51 @@
+# Local recovery copies and private source documents
+/.local-backups/
+*.docx
+*.doc
+*.key
+*.pem
+.env
+.env.*
+
+# Track ordinary application documents in the private repository.
+*.pdf
+!/sources/**/*.pdf
+!/sources/**/*.docx
+!/generated-applications/**/*.pdf
+!/generated-applications/**/*.docx
+!/job-descriptions/**/*.pdf
+!/templates/**/*.docx
+
+# Keep sensitive originals local, even inside an otherwise tracked folder.
+[Pp]rivate/
+*.[pP]12
+*.pfx
+**/*[Tt][Rr][Aa][Nn][Ss][Cc][Rr][Ii][Pp][Tt]*.*
+/generated-applications/**/*.zip
+
+# TeX intermediates
+*.aux
+*.fdb_latexmk
+*.fdb-latexmk
+*.fls
+*.log
+*.out
+*.synctex*
+*.toc
+*.bbl
+*.blg
+*.bcf
+*.run.xml
+*.nav
+*.snm
+*.vrb
+*.xdv
+
+# Local editor and OS files
+.DS_Store
+._*
+~$*
+*.swp
+*.tmp
+/.idea/
+/.vscode/
