@@ -35,9 +35,31 @@ git branch -m main
 
 Removing the original remote keeps your changes local until you connect your own private repository. If you maintain the template, share it through a separate repository containing only the clean branch. A single-branch clone limits what gets downloaded. Anyone with access to the personal repository may still read its other branches.
 
-### Set the candidate and field
+### Assistant setup
 
 Use an assistant that can read and write repository files and read your source formats. There’s no build tool or background service.
+
+Open the repository root in your assistant. If you use a ChatGPT project with the repository connected, paste the following into the project instructions. Assistants that automatically load [AGENTS.md](AGENTS.md) can skip this step.
+
+```text
+This project manages my career portfolio, résumé masterfile,
+and job application workflows.
+
+The primary workspace is the connected job search repository.
+Use repository-relative paths throughout.
+
+For any task involving the workspace, first read and follow
+the root-level AGENTS.md, including its workflow routing,
+preflight verification and evidence requirements.
+
+If AGENTS.md is missing or inaccessible, inform me before
+performing any dependent workflow.
+
+For general discussions and questions that do not require
+repository access, respond normally without loading files.
+```
+
+### Set the candidate and field
 
 Fill in [the candidate profile](sources/candidate-profile.md) with dated background and goals. Leave unknowns blank. Keep personal details out of `AGENTS.md` and assistant settings.
 
