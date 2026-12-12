@@ -7,10 +7,12 @@
 .env
 .env.*
 
+# Keep original evidence local. Preserve the directory in fresh clones.
+/sources/*
+!/sources/.gitkeep
+
 # Track ordinary application documents in the private repository.
 *.pdf
-!/sources/**/*.pdf
-!/sources/**/*.docx
 !/generated-applications/**/*.pdf
 !/generated-applications/**/*.docx
 !/job-descriptions/**/*.pdf

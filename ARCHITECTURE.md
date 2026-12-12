@@ -18,7 +18,7 @@ Use progressive disclosure. Load a document when the current decision needs it. 
 | Changing how the system works | This document | Check the rationale and compatibility constraints. |
 | Running a workflow | The selected [prompt](masterfile/prompts/) | Get that workflow’s inputs, actions, checks and stopping point. |
 | Interpreting specialized work | Relevant parts of the [domain guide](domain-guide.md) | Identify evidence worth extracting without repeating domain checklists. |
-| Establishing or updating goals | [Candidate profile](sources/candidate-profile.md) | Separate stated preferences from demonstrated qualifications. |
+| Establishing or updating goals | [Candidate profile](candidate-profile.md) | Separate stated preferences from demonstrated qualifications. |
 | Tailoring an application | [Populated masterfile](masterfile/masterfile.md), posting and template | Select supported content without loading the entire source archive. |
 
 ### How much to read
@@ -43,7 +43,7 @@ Stable IDs connect these records. Preserve IDs, aliases, corrections and user ed
 - **Independent workflows.** [Build](masterfile/prompts/01-build.md) establishes or resumes a baseline. [Update](masterfile/prompts/03-update.md) merges changes. [Enrich](masterfile/prompts/02-enrich.md) recovers missing details. [Audit](masterfile/prompts/04-audit.md) checks support or tests role fit. Use saved state and the request to choose. File numbers and project milestones never trigger the next workflow.
 - **Visible execution.** Preflight makes the selected instructions, mode and intended edits visible before work. Save progress at recoverable boundaries and verify changed records afterward. Distinguish incomplete coverage from completion.
 - **Evidence and storage are independent.** The register records what each source can establish. A file in `sources/applications/` can prompt a question. Moving it to `sources/private/` cannot upgrade its authority. Keep conflicting claims and proposed measurements outside usable bullets. Follow the claim labels in AGENTS.md.
-- **Private by default.** Keep sensitive originals and backups local. Git ignores do not encrypt data. Preserve local-only references when working on another machine. The user controls staging, commits and publication.
+- **Private by default.** Keep the candidate profile at the root so it can travel with the private repository while all originals stay local. Track only `sources/.gitkeep` to preserve the directory in fresh clones. Inventory the local filesystem because Git omits ignored evidence. Back up originals separately. Git ignores do not encrypt data. Preserve local-only references when working on another machine. The user controls staging, commits and publication.
 - **Portable paths and state.** Use repository-relative links and lowercase kebab-case, retaining conventional filenames. Avoid dependencies on a specific machine, model, conversation or folder name. Keep the populated masterfile usable on its own.
 
 ## Sharing a clean starting point

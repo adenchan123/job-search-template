@@ -11,7 +11,8 @@ This template starts with a blank candidate profile and no preset profession. Ca
 | Path | Purpose |
 |---|---|
 | [AGENTS.md](AGENTS.md) | Workflow selection, evidence rules and file permissions |
-| `sources/` | Candidate profile and original records |
+| [candidate-profile.md](candidate-profile.md) | Candidate background and goals |
+| `sources/` | Local originals, ignored except for `.gitkeep` |
 | [domain-guide.md](domain-guide.md) | Field-specific criteria for evaluating experience |
 | [masterfile/](masterfile/README.md) | Workflow prompts and saved records |
 | `job-descriptions/` | Target postings |
@@ -50,7 +51,7 @@ Answer general questions without loading repository files.
 
 ### Set the candidate and field
 
-Fill in [the candidate profile](sources/candidate-profile.md) with dated background and goals. Leave unknowns blank. Keep personal details out of `AGENTS.md` and assistant settings.
+Fill in [the candidate profile](candidate-profile.md) with dated background and goals. Leave unknowns blank. Keep personal details out of `AGENTS.md` and assistant settings.
 
 The template includes general criteria in the [domain guide](domain-guide.md). To specialize it, add a section for each field, link it from the domain index and adapt the skill categories. Keep the shared headings so the workflow links continue to work. Adjust [the résumé template](templates/resume.tex) to suit your field.
 
@@ -59,7 +60,7 @@ The template includes general criteria in the [domain guide](domain-guide.md). T
 Create missing folders as needed.
 
 - Put historical résumés in `sources/resumes/`, project artifacts in `sources/projects/` and standalone records directly in `sources/`.
-- Keep transcripts and sensitive originals in `sources/private/` and back them up separately. Git ignores these originals. Tracked records can still contain filenames, hashes and extracted details. Review them before sharing.
+- Keep transcripts and sensitive originals in `sources/private/`. Back up all of `sources/` separately. Fresh clones contain only the placeholder. Git ignore rules do not remove previously tracked files or history. Tracked records can still contain filenames, hashes and extracted details. Review them before sharing.
 - Old tailored applications in `sources/applications/` can suggest follow-up questions only.
 
 Once the inputs are in place, [run the first build](masterfile/README.md#first-build).
