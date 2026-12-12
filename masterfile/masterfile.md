@@ -4,7 +4,7 @@
 
 ## How to use this document
 
-Select relevant entries by individual contribution, depth of work and evidence of results. Preserve dates, ownership, units, status and qualifications when rephrasing. Course exposure alone does not establish hands-on skill. Use bullets as alternatives and avoid repeating one achievement. Keep internal IDs and source references off submitted materials. Omit unsupported claims. Flag material gaps separately and seek confirmation before adding them.
+Start with Profile, Domains and Skills. Follow ranked IDs to full entries. Search other sections for requirements, synonyms and transferable work before reporting gaps. Choose by personal contribution, depth and evidence of results. Preserve dates, ownership, units, status and qualifications when rephrasing. Course exposure alone does not establish hands-on skill. Use bullets as alternatives and avoid repeating one achievement. Keep internal IDs and citations out of application drafts. Omit unsupported claims. Flag material gaps separately and seek confirmation before adding them.
 
 [Profile](#profile) · [Education](#education) · [Work](#work) · [Projects](#projects) · [Labs](#labs) · [Skills](#skills) · [Leadership](#leadership) · [Recognition](#recognition) · [Interviews](#interviews) · [Domains](#domains)
 
@@ -61,7 +61,7 @@ Dates, status, organization or course, role, team, domains, links and SRCs. Map 
 
 ## Interviews
 
-<!-- Link situation, responsibility, personal actions, outcome and supported learning to record IDs. -->
+<!-- Index stories by situation and record ID. Link to responsibilities, actions, outcomes and lessons in the entry. -->
 
 ## Domains
 

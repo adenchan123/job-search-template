@@ -1,6 +1,6 @@
 # Using the masterfile
 
-Open the repository root in your assistant. If it doesn’t load [AGENTS.md](../AGENTS.md) automatically, ask it to read that file first. A new chat can continue from the saved records.
+Open the repository root in your assistant. If it doesn’t load [AGENTS.md](../AGENTS.md) automatically, ask it to read that file first. A new chat can continue from the saved records. Name a topic, file or record ID to focus an update or interview. Ask for a general refresh to check all approved paths.
 
 For a new candidate or a different field, start with [repository setup](../README.md#adapting-the-repository).
 
@@ -22,7 +22,7 @@ Choose the request that matches what changed. These workflows can run independen
 | [Audit claims](prompts/04-audit.md) | “Check the evidence, bullet quality, technical depth and repetition. Report only.” |
 | [Test role fit](prompts/04-audit.md#readiness-tests) | “Test my saved targets.” Or “Test all [example roles](../domain-guide.md#domain-index-and-readiness-examples) at my target level.” |
 
-You can pause an interview or skip questions. For an independent audit, start a fresh chat. Include **report only** to prevent edits. Otherwise an audit may correct clear transcription or reference errors and record gaps. Wording and consolidation suggestions stay in the report.
+You can pause an interview or skip questions. For an independent audit, start a fresh chat. Readiness is always read-only. Include **report only** for an audit to prevent edits. Otherwise an audit may correct clear transcription or reference errors and record gaps. Wording and consolidation suggestions stay in the report.
 
 ## Review changes
 

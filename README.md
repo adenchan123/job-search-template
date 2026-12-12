@@ -42,21 +42,10 @@ Use an assistant that can read and write repository files and read your source f
 Open the repository root in your assistant. If you use a ChatGPT project with the repository connected, paste the following into the project instructions. Assistants that automatically load [AGENTS.md](AGENTS.md) can skip this step.
 
 ```text
-This project manages my career portfolio, résumé masterfile,
-and job application workflows.
-
-The primary workspace is the connected job search repository.
-Use repository-relative paths throughout.
-
-For any task involving the workspace, first read and follow
-the root-level AGENTS.md, including its workflow routing,
-preflight verification and evidence requirements.
-
-If AGENTS.md is missing or inaccessible, inform me before
-performing any dependent workflow.
-
-For general discussions and questions that do not require
-repository access, respond normally without loading files.
+Use the connected job search repository and relative paths.
+For workspace tasks, read and follow root AGENTS.md first.
+If missing or inaccessible, tell me before dependent work.
+Answer general questions without loading repository files.
 ```
 
 ### Set the candidate and field

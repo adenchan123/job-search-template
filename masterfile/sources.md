@@ -11,7 +11,7 @@ Each ID preserves its original path and SHA-256. Count byte-identical files once
 
 ## Processing history
 
-An intake file without events is UNREAD. Append new file versions to the ledger, preserving original rows. Link changed bytes to the previous SRC. Log moves under the existing SRC with old and new paths. Use the latest event for status and the last recorded path for location. Preserve prior restrictions.
+Default to UNREAD until a processing status is recorded. Append new file versions to the ledger, preserving original rows. Link changed bytes to the previous SRC. Log moves under the existing SRC with old and new paths. Use the latest status event and reconcile all active paths from moves, copies and removals. Path-only events preserve extraction status. Keep prior restrictions.
 
 For PARTIAL or BLOCKED work, record covered portions, obstacle and next locator. For duplicates name the canonical SRC. Keep classification visible regardless of status.
 

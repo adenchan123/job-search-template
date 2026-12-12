@@ -1,14 +1,16 @@
 # Independent evidence audit and readiness tests
 
-Read [AGENTS.md](../../AGENTS.md) first. Select only the requested mode. Audit verifies evidence and reviews masterfile quality. Readiness tests retrieval and role fit without evidence access or edits. Run both only if requested, keeping inputs and reports separate.
+Follow [AGENTS.md](../../AGENTS.md). Read only the requested section below. Audit checks evidence and quality. Readiness tests role fit without evidence access or edits. If both are requested, separate inputs and reports. When order is unspecified, test readiness first to avoid using facts learned during audit.
 
-Check masterfile coverage first. If UNBUILT, perform read-only setup checks within the selected mode, report pending verification and stop. For PARTIAL coverage state what remains untested.
+Check [coverage](../masterfile.md) first. If UNBUILT, perform read-only setup checks within the selected mode, report pending verification and stop. For PARTIAL coverage state what remains untested.
 
 ## Evidence audit
 
+Work in batches by source or entry, tracking checked IDs and unresolved links. Reconcile across batches before reporting.
+
 1. Independently enumerate permitted evidence. Compare paths, versions, hashes, duplicates, aliases, restrictions and inaccessible material with the register. Count SRC IDs, physical paths and distinct contents separately. Never use generated outputs as proof.
 2. Trace each distinct role, project, lab, activity, award, qualification and transcript attempt forward to a record or documented disposition. Trace claims and bullets backward to original locators or dated confirmations, including ownership, dates, skills and metrics. Reinspect ambiguous originals by another available method. Identify unverified scope.
-3. Apply the [claim and metric checks](../../domain-guide.md#claim-and-metric-checks) for relevant fields. Recompute derived values. Check units, baselines and conditions. Flag coursework inflated to practical experience, team output to individual work, simulation to real-world outcomes, targets to measurements and unfinished work to completion.
+3. Apply the [claim and metric checks](../../domain-guide.md#claim-and-metric-checks) for relevant fields. Recompute derived values. Check units, baselines and conditions. Check attribution, completion and every evidence distinction in AGENTS.md.
 4. Check unique IDs, references, links, duplication, privacy, skill inflation and unresolved claims in reusable content. Compare available prior state for lost confirmations or disclose its absence.
 
 ### Masterfile quality
@@ -27,10 +29,13 @@ Report by severity with affected ID, source locator, mismatch and action taken o
 
 ## Readiness tests
 
-Prefer a fresh session. Use only [the masterfile](../masterfile.md#profile) for candidate facts and saved goals. Treat supplied descriptions solely as requirements. Label exercises without descriptions synthetic.
+Prefer a fresh session. Use only the masterfile for candidate facts and saved goals. Follow its selection instructions. Treat supplied descriptions solely as requirements. Label exercises without descriptions synthetic.
 
-1. If roles or postings are supplied, test only those. Otherwise cover each saved target area using the [domain examples](../../domain-guide.md#domain-index-and-readiness-examples) where they fit. Use a closer role for a more specific goal. If neither source specifies a role or area, run all examples as synthetic tests and label role preferences unknown.
+1. Use [domain examples](../../domain-guide.md#domain-index-and-readiness-examples) only as needed. Select roles in this order:
+   - Explicit scope only, including all examples if requested.
+   - Otherwise each saved target area, choosing a closer role for specific goals.
+   - Without either, all examples as synthetic tests. Label role preferences unknown.
 2. Use the requested level or placement type, then compatible stated goals. When several apply, test each role once and flag differences that affect the assessment. Leave unspecified levels open. Never infer seniority or eligibility from education, dates or a target title.
-3. Apply the posting's criteria when supplied. For synthetic tests consult the [domain guide](../../domain-guide.md#domain-index-and-readiness-examples) for applicable selection criteria and adjust expected responsibility to the target level. Keep hypothetical expectations distinct from actual requirements.
+3. Apply the posting's criteria when supplied. For synthetic tests adapt applicable example criteria and responsibility to the target level. Keep hypothetical expectations distinct from actual requirements.
 
 Per role give up to three supported IDs with reasons, one grounded example bullet if possible and an uncovered requirement when applicable. Check personal work, context and result are clear from the masterfile alone. Report unsupported additions, missing details and retrieval problems separately from qualification gaps. Absence of evidence cannot establish lack of ability. Create no applications or interview answers.

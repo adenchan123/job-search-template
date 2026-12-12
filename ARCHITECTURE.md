@@ -21,6 +21,12 @@ Use progressive disclosure. Load a document when the current decision needs it. 
 | Establishing or updating goals | [Candidate profile](sources/candidate-profile.md) | Separate stated preferences from demonstrated qualifications. |
 | Tailoring an application | [Populated masterfile](masterfile/masterfile.md), posting and template | Select supported content without loading the entire source archive. |
 
+### How much to read
+
+Use headings and stable IDs as the index. Read a shared section in place, including its applicable rules. A Markdown anchor identifies the section but a file reader may still return the whole document. Request ranges or search locally when useful. A focused correction needs relevant source rows, later events, aliases and all dependent claims. Full builds and evidence audits still cover the entire eligible scope in batches. This keeps history available without maintaining a second index or repeatedly loading hashes.
+
+For selection, use rankings as leads. Search across the masterfile for missed requirements and read full matching entries before judging support. This protects unranked work and transferable skills as the record grows.
+
 ## Why the records are separate
 
 | Record | Responsibility | Reason |

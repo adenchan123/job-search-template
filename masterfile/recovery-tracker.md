@@ -1,8 +1,8 @@
 # Information recovery
 
-**Initial state** — Awaiting first build. No interview started at setup.
-
 ## Next session
+
+**Initial state** — Awaiting first build. No interview started at setup. Replace this line at the first checkpoint.
 
 Maintain one checkpoint with date, last round, scope, interview status (waiting, paused or complete), pending GAP IDs and next action. Resume unanswered items without assigning new IDs. Silence confirms nothing. For DEFERRED items retain the reason or revisit trigger. Resume only when due, requested or materially changed.
 
@@ -15,7 +15,7 @@ Maintain one checkpoint with date, last round, scope, interview status (waiting,
 - **P2** covers missing accomplishments, professional judgment, evidence of results and useful measurements.
 - **P3** covers optional details with modest application value.
 
-Use UNREVIEWED → IN_PROGRESS → RESOLVED, DEFERRED or UNRECOVERABLE. Resolve only the supported portion and retain the outstanding question. Cite the resolution SRC or explain deferral or closure. Keep closed rows compact. Reopen closed questions only on request or materially new evidence. Record competing claims and their locators here. Keep them out of usable bullets.
+Use UNREVIEWED → IN_PROGRESS → RESOLVED, DEFERRED or UNRECOVERABLE. For partial answers cite what was resolved and leave the remaining question open under the same ID. Cite the resolution SRC or explain deferral or closure. Keep closed rows compact. Reopen closed questions only on request or materially new evidence. Record competing claims and their locators here. Keep them out of usable bullets.
 
 ## Experience coverage
 
