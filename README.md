@@ -11,6 +11,7 @@ This template starts with a blank candidate profile and no preset profession. Ca
 | Path | Purpose |
 |---|---|
 | [AGENTS.md](AGENTS.md) | Workflow selection, evidence rules and file permissions |
+| [repo-findings.md](repo-findings.md) | Lessons and experiments about how the repository works |
 | [candidate-profile.md](candidate-profile.md) | Candidate background and goals |
 | `sources/` | Local originals, ignored except for `.gitkeep` |
 | [domain-guide.md](domain-guide.md) | Field-specific criteria for evaluating experience |
@@ -20,6 +21,18 @@ This template starts with a blank candidate profile and no preset profession. Ca
 | `generated-applications/` | Tailored drafts, excluded from factual intake |
 
 See [ARCHITECTURE.md](ARCHITECTURE.md) for design decisions and the rationale behind these boundaries.
+
+## Learning from repository use
+
+During writable tasks the assistant saves useful discoveries automatically and mentions them when saved. Routine success needs no entry. You can also say “Record this as a finding” and describe what happened and why it matters.
+
+Try these read-only review requests.
+
+- “Review findings about Build. Which problems keep recurring?”
+- “What have we learned about working with LLMs? Which approaches did we reject and why?”
+- “Which optimizations still lack evidence of improvement? What could we simplify or remove?”
+
+Ask separately to implement a change. Existing workflows work with an empty register. Keep real-world job-search results and personal details out of it.
 
 ## Adapting the repository
 

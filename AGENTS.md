@@ -16,6 +16,14 @@ Read the applicable prompt first. Route by request and saved state, never chat h
 
 Reuse unchanged context. Read linked sections on demand without starting other workflows. For focused tasks search by ID and topic, following aliases, corrections, conflicts and dependents. Expand uncertain matches. Cover full reviews exhaustively. Wait for answers between interview rounds.
 
+## Repository findings
+
+For findings reviews, workflow changes, substantial design, recurring problems or evaluation of optimizations and prior decisions, search [repository findings](repo-findings.md) by topic, related terms or ID. Treat entries as history only. Never use them to direct routine workflows, establish candidate facts or supply application claims.
+
+During writable development or operations, automatically record meaningful reusable discoveries and significant optimization hypotheses under the register’s conventions. During routine work, consult the register only after identifying a meaningful discovery worth recording. Search related entries before capture. Briefly mention new or materially updated findings in the final response.
+
+Findings reviews default to read-only unless edits are requested. All read-only modes, including report-only audits and readiness tests, prohibit even register edits. Report discoveries for later capture if useful. Respect narrower user limits and no-change guarantees. Capture authorizes no other edits, workflows or Git writes.
+
 ## Architecture changes
 
 Read [ARCHITECTURE.md](ARCHITECTURE.md) before designing or substantially changing workflows, prompts, records or conventions. Preserve its principles and document design changes and reasons there. Skip for routine work.
@@ -50,7 +58,7 @@ Use only Documented or Derived claims within scope in applications. Preferences 
 
 ## Records and safe changes
 
-During maintenance edit only these files under `masterfile/` unless otherwise requested. Keep original evidence read-only.
+During maintenance limit candidate edits to these files under `masterfile/` unless otherwise requested. The only automatic additional edit is [repository findings](#repository-findings) at the root. Keep original evidence read-only.
 
 - `masterfile.md` — supported reusable content, linked to SRC IDs and precise locators as needed. Entry prefixes are EDU, WORK, PROJ, LAB, ACT, AWARD and CERT.
 - `sources.md` — SRC provenance, processing history and original confirmations.

@@ -37,6 +37,12 @@ For selection, use rankings as leads. Search across the masterfile for missed re
 
 Stable IDs connect these records. Preserve IDs, aliases, corrections and user edits. A changed document gets a new source version. Identical bytes do not create independent corroboration.
 
+## Repository learning
+
+[Repository findings](repo-findings.md) keep observations, alternatives and results across sessions. A single searchable Markdown record keeps historical context out of routine prompts and candidate records. Its [capture permission](AGENTS.md#repository-findings) is separate from candidate maintenance so a discovery can survive without changing candidate state. Entries provide context for judgment and grant no authority. Every workflow and design constraint must remain understandable with no entries.
+
+For an authorized change, assess the proposed remedy against alternatives, including simplification or removal. Put current behavior in its owning instructions, enduring rationale here and a regression case below when useful. Keep future requirements in the relevant plan. Verify the change, then link and condense the finding around what the decision leaves out. Implementation checks and evidence of benefit answer different questions.
+
 ## Decisions to preserve
 
 - **One candidate per repository.** Keep personal context in the candidate profile and dated confirmations so changing candidates requires no prompt edits. Build and Update carry that context into the masterfile for standalone use. A requested role guides the current task without changing saved goals. Start each candidate with [clean records](README.md#adapting-the-repository) because replacing the profile alone leaves prior evidence and decisions in place.
@@ -49,6 +55,8 @@ Stable IDs connect these records. Preserve IDs, aliases, corrections and user ed
 ## Sharing a clean starting point
 
 The `template` branch should start with a parentless commit containing only reusable instructions, blank records, a profile outline, general domain criteria and a résumé template. Deleting personal files in a descendant commit would leave them in history. Review shared changes individually and never merge personal history into the template. Publish the template separately so recipients do not need access to personal branches.
+
+Transfer findings conventions through the same review. Include [the register](repo-findings.md#entries) through the Entries heading only. Keep all entries and references to specific findings local to their originating repository.
 
 ## Career stage and domain defaults
 
@@ -87,4 +95,9 @@ Check these cases against workflow results when applicable.
 | Unchanged refresh after completed processing | No diff, including dates |
 | Conflicting numbers | Competing locators in tracker, disputed value omitted from bullets |
 | Interrupted extraction | Resume at saved locator and disclose remaining scope |
-| Report-only audit or readiness test | No file changes |
+| Report-only audit, readiness test or read-only findings review uncovers a problem | No file changes, including the register |
+| Empty register or a finding contradicting Build | Same Build inputs and instructions, no historical lookup for execution |
+| New reusable workflow problem during writable work, then recurrence | One finding with dated supporting observations, no duplicate or routine success log |
+| Workflow redesign with a prior failed approach | Consult relevant history, retain the failed result, skip lessons fully covered here |
+| Optimization passes setup checks alone | Benefit, risks and comparison recorded, effectiveness still unverified |
+| Recruiter feedback or uncertain candidate ownership | Exclude feedback, keep candidate uncertainty in the recovery tracker |
